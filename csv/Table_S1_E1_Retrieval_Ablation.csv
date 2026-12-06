@@ -1,0 +1,17 @@
+﻿Retrieval_Mode,Resource_Tier,N_Queries,Recall_at_1_pct,Recall_at_5_pct,Recall_at_5_CI95_Low_pct,Recall_at_5_CI95_High_pct,MRR_at_5,Median_Latency_ms,P95_Latency_ms
+BM25 Lexical Search,Overall,100,10.0,26.0,18.4,35.4,0.1493,3.5,12.5
+BM25 Lexical Search,High,34,5.9,20.6,10.3,36.8,0.1005,2.5,11.9
+BM25 Lexical Search,Medium,33,18.2,27.3,15.1,44.2,0.2056,11.5,13.3
+BM25 Lexical Search,Long-Tail,33,6.1,30.3,17.4,47.3,0.1434,2.2,12.2
+Dense Vector Search,Overall,100,28.0,39.0,30.0,48.8,0.3228,18.2,20.7
+Dense Vector Search,High,34,14.7,23.5,12.4,40.0,0.1863,18.4,20.3
+Dense Vector Search,Medium,33,21.2,30.3,17.4,47.3,0.2384,18.5,21.9
+Dense Vector Search,Long-Tail,33,48.5,63.6,46.6,77.8,0.548,18.1,19.6
+Hybrid (BM25 + Dense),Overall,100,30.0,47.0,37.5,56.7,0.3595,20.9,32.5
+Hybrid (BM25 + Dense),High,34,20.6,38.2,23.9,55.0,0.2647,19.6,30.8
+Hybrid (BM25 + Dense),Medium,33,33.3,42.4,27.2,59.2,0.3687,28.8,33.2
+Hybrid (BM25 + Dense),Long-Tail,33,36.4,60.6,43.7,75.3,0.448,20.8,30.8
+Full RingAvity KG + Hybrid Retrieval,Overall,100,74.0,86.0,77.9,91.5,0.7933,582.8,1924.6
+Full RingAvity KG + Hybrid Retrieval,High,34,55.9,67.7,50.8,80.9,0.6029,642.5,3578.8
+Full RingAvity KG + Hybrid Retrieval,Medium,33,78.8,90.9,76.4,96.9,0.8485,552.4,1924.6
+Full RingAvity KG + Hybrid Retrieval,Long-Tail,33,87.9,100.0,89.6,100.0,0.9343,596.7,1576.1
