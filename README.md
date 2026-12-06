@@ -1,30 +1,63 @@
-# RingAvity Benchmarks & Supplementary Data (E1–E7)
+<div align="center">
 
-**Interactive Online Preview (GitHub Pages):** https://ringavity.github.io/RingAvity-Benchmarks/  
-**Permanent Zenodo Archive (v1.0.0):** https://doi.org/10.5281/zenodo.24897747 (Concept DOI: `10.5281/zenodo.24897746`)  
-**Platform Repository:** https://github.com/RingAvity/RingAvity
+<h1>RingAvity-Benchmarks</h1>
 
-## Authors
-- **Yuan Xu** — College of Computer and Cyber Security, Fujian Normal University ([ORCID: 0009-0007-7651-4226](https://orcid.org/0009-0007-7651-4226))
-- **Kai Zhao*** — College of Life Sciences, Fujian Normal University ([ORCID: 0000-0003-0468-2128](https://orcid.org/0000-0003-0468-2128))
+<p><strong>Reproducible Computational Benchmarks, Live Crossref Citation Audits, and Structural Validation Datasets (E1–E7)</strong></p>
 
-## Benchmark Suite Summary
+<p>
+  <a href="https://doi.org/10.5281/zenodo.24897747"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.24897747-1D4E89?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI"></a>
+  <a href="https://ringavity.github.io/RingAvity-Benchmarks/"><img src="https://img.shields.io/badge/Interactive%20Viewer-GitHub%20Pages-2D6A4F?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages Viewer"></a>
+  <a href="https://github.com/RingAvity/RingAvity"><img src="https://img.shields.io/badge/Main%20Platform-RingAvity-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="RingAvity Main"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Data%20License-CC%20BY%204.0-334155?style=for-the-badge" alt="License"></a>
+</p>
 
-| Track | Scope | Scale | Headline Measured Result | File |
-| :--- | :--- | ---: | :--- | :--- |
-| **E1** | Retrieval ablation | 100 queries | Recall@5: BM25 26.0% -> Hybrid 47.0% -> **Full KG 86.0%** (Long-Tail **100.0%**, MRR@5 0.793) | `csv/Table_S1_E1_Retrieval_Ablation.csv` |
-| **E2** | 12-system stratified QA & DOI audit | 4,320 calls | RingAvity reaches **88.1–89.7%** Grounded QA on flagship models and lifts 27B open-weight Qwen3.8 from 0.0% to **75.3%** (+75.3 pp); **99.1–100.0%** Crossref-valid DOIs; 79–117 valid 2025–2026 citations | `csv/Table_S2_E2_E3_12System_Benchmark.csv` |
-| **E3** | 80-target 5-axis enzyme redesign | 960 designs | **97.5–100.0%** feasible with 0 catalytic-core violations across all 4 backbones (vs 0.0–2.5% standalone LLMs) | `csv/Table_S2_E2_E3_12System_Benchmark.csv` |
-| **E4** | Paired Holo vs Apo plant crystal benchmark | 25 enzymes | Boltz-2.1 Holo median RMSD **0.707 A vs 1.250 A** (p = 0.00135), cofactor clash **0.0% vs 32.0%** (GNINA 0.0% vs 48.0%) | `csv/Table_S4_E4_Holo_vs_Apo_25Enzymes.csv` |
-| **E5** | AtPAL1 homotetramer MD-NAC | 8 variants, 3.6 ns | **A6** ranks #1 (NAC **31.6%**, WT 0.0%); static-docking decoy **A7** rejected by MD-NAC (0.89%) | `csv/Table_S5_E5_AtPAL1_Homotetramer_MD.csv` |
-| **E6** | ProteinGym v1.0 zero-shot DMS | 500 variants / 20 enzymes | Holo geometry + GNINA mean rho **+0.264** (vs pLDDT -0.029); inside catalytic pocket <=10 A GNINA surges 7.5x to **rho = +0.350** (p = 0.00048) | `csv/Table_S6a_E6_ProteinGym_500Variants.csv` |
-| **E7** | CatPred OOD cross-family kinetics | 102 complexes | Boltz-2.1 Holo zero-shot OOD *pKm* **rho = +0.390** (p = 0.0022) | `csv/Table_S7_E7_CatPred_OOD_102Complexes.csv` |
+</div>
 
-## Files in This Repository
-- `index.html` / `preview.html` — Self-contained academic benchmark browser (also served via GitHub Pages).
-- `RingAvity_Supplementary_Tables.xlsx` — Publication-formatted multi-sheet Supplementary Tables S1–S7.
-- `csv/` — Machine-readable UTF-8 CSV exports for every table.
-- `CITATION.cff` — Standard citation metadata.
+---
 
-## License
-Benchmark datasets and supplementary tables are released under **CC-BY-4.0**. Evaluation scripts and HTML preview code are released under the **MIT License**.
+## Quick Access
+
+- **Interactive Academic Data Preview:** [https://ringavity.github.io/RingAvity-Benchmarks/](https://ringavity.github.io/RingAvity-Benchmarks/)
+- **Formatted Supplementary Workbook:** [`RingAvity_Supplementary_Tables.xlsx`](RingAvity_Supplementary_Tables.xlsx) (10 formatted three-line academic sheets covering Tables S1–S7)
+- **Full Raw Archive (24 Sanitized LLM Logs + 110 Boltz-2.1 3D Complexes):** [https://doi.org/10.5281/zenodo.24897747](https://doi.org/10.5281/zenodo.24897747)
+
+---
+
+## Visual Summary
+
+<div align="center">
+  <img src="assets/Fig3_12System_QA_and_Citation_Audit.png" alt="12-System Stratified QA and Crossref DOI Audit" width="94%">
+  <br><br>
+  <img src="assets/Fig4_Paired_Gain_Design80_and_Cost.png" alt="Paired Gain, Design80 Feasibility and API Cost" width="94%">
+  <br><br>
+  <img src="assets/Fig7_E4_HoloApo_and_E5_Real_MD_Trajectories.png" alt="E4 Holo vs Apo and E5 AtPAL1 MD Trajectories" width="94%">
+</div>
+
+---
+
+## Supplementary Tables Index (`csv/`)
+
+| Table | File | Scope | Key Headline Metrics |
+|---|---|---|---|
+| **Table S1** | [`Table_S1_E1_Retrieval_Ablation.csv`](csv/Table_S1_E1_Retrieval_Ablation.csv) | E1 Retrieval Ablation (`n = 100`) | Recall@5: `26.0%` (BM25) &rarr; `47.0%` (Hybrid) &rarr; **`86.0%`** overall / **`100.0%`** long-tail (MRR@5 `0.793`) |
+| **Table S2** | [`Table_S2_E2_E3_12System_Benchmark.csv`](csv/Table_S2_E2_E3_12System_Benchmark.csv) | E2 & E3 12-System Master Table (`5,280` calls) | RingAvity Qwen4-Max **`89.7%`** grounded QA, **`99.1%`** valid DOI, **`100.0%`** Design80 (`$0.72`); 27B **`75.3%`** (`$0.15`) |
+| **Table S3** | [`Table_S3_E2_Citation_Year_Distribution.csv`](csv/Table_S3_E2_Citation_Year_Distribution.csv) | 2000–2026 Crossref Freshness Audit | **`79–117`** valid 2025–2026 DOIs across RingAvity tiers vs. **`0`** across all 7 standalone LLMs |
+| **Table S4** | [`Table_S4_E4_Holo_vs_Apo_25Enzymes.csv`](csv/Table_S4_E4_Holo_vs_Apo_25Enzymes.csv) | E4 Paired Holo vs. Apo (`n = 25` plant crystals) | Boltz-2.1 median RMSD **`0.707 vs. 1.250 Å`** (*P* = `0.00135`); cofactor clash **`0.0% vs. 32.0%`** (GNINA `0.0% vs. 48.0%`) |
+| **Table S5** | [`Table_S5_E5_AtPAL1_Homotetramer_MD.csv`](csv/Table_S5_E5_AtPAL1_Homotetramer_MD.csv) | E5 AtPAL1 Homotetramer MD (`8` constructs &times; `450 ps`) | Lead **A6**: pLDDT **`0.951`**, GNINA **`−7.73`**, **`31.6%` NAC** vs. **C0 WT** (`0.0%`) & **A7 Decoy** (`−8.05` &rarr; `0.9%`) |
+| **Table S6a/b** | [`Table_S6a_E6_ProteinGym_PerEnzyme.csv`](csv/Table_S6a_E6_ProteinGym_PerEnzyme.csv) · [`Table_S6b_E6_ProteinGym_500Variants.csv`](csv/Table_S6b_E6_ProteinGym_500Variants.csv) | E6 ProteinGym v1.0 (`500` variants / `20` enzymes) | Pocket (&le;10 Å) GNINA **7.5&times;** surge (**&rho; = `+0.350`**, *P* = `0.00048`); Distal (&gt;10 Å) core burial (**&rho; = `−0.303`**) |
+| **Table S7** | [`Table_S7_E7_CatPred_OOD_102Complexes.csv`](csv/Table_S7_E7_CatPred_OOD_102Complexes.csv) | E7 CatPred OOD (`102` complexes; `59 Km`) | Cross-family zero-shot p*K*<sub>m</sub> Spearman **&rho; = `+0.390`** (*P* = `0.0022`), Pearson ***r* = `+0.388`** (*P* = `0.0024`) |
+
+---
+
+## Citation
+
+```bibtex
+@dataset{xu_zhao_2026_ringavity,
+  author       = {Xu, Yuan and Zhao, Kai},
+  title        = {RingAvity Benchmarks (E1--E7): Knowledge-Grounded Plant Aromatic Enzyme Discovery and Redesign},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24897747},
+  url          = {https://doi.org/10.5281/zenodo.24897747}
+}
+```
