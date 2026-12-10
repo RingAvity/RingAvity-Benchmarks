@@ -52,8 +52,8 @@
 ## Citation
 
 ```bibtex
-@dataset{xu_zhao_2026_ringavity,
-  author       = {Xu, Yuan and Zhao, Kai},
+@dataset{wu_xu_zhao_2026_ringavity,
+  author       = {Wu, Yaqi and Xu, Yuan and Zhao, Kai},
   title        = {RingAvity Benchmarks (E1--E7): Knowledge-Grounded Plant Aromatic Enzyme Discovery and Redesign},
   year         = {2026},
   publisher    = {Zenodo},
