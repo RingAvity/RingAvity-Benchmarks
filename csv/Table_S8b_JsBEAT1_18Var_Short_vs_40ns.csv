@@ -1,0 +1,19 @@
+﻿Variant,Short_20ps_Implicit_NAC_pct,Explicit_40ns_TIP3P_NAC_pct,Delta_Explicit_Minus_Short_pp,Classification
+L37F,0.0,29.89,29.89,Rescued Explicit Hit
+V370I,0.0,20.89,20.89,Rescued Explicit Hit
+C291W,0.0,17.95,17.95,Rescued Explicit Hit
+I401V,15.0,14.74,-0.26,First-Shell Pocket Variant
+F39Y,10.0,11.68,1.68,First-Shell Pocket Variant
+G36A,5.0,10.47,5.47,First-Shell Pocket Variant
+Lead2_G36A_Y314W,5.0,8.19,3.19,Double-Mutant Lead
+Y314F,50.0,8.11,-41.89,Short-MD False #1
+C291A,10.0,6.32,-3.68,First-Shell Pocket Variant
+F39A,0.0,5.63,5.63,First-Shell Pocket Variant
+V370A,5.0,5.26,0.26,First-Shell Pocket Variant
+F312L,15.0,4.16,-10.84,First-Shell Pocket Variant
+WT,25.0,3.3,-21.7,Wild-Type
+G36L,5.0,3.05,-1.95,First-Shell Pocket Variant
+Lead1_C291V_G36V,25.0,2.95,-22.05,Double-Mutant Lead
+Decoy_F39W_N293A,0.0,2.44,2.44,Static Decoy
+H161A,0.0,2.11,2.11,Catalytic-Null Control
+C291L,0.0,0.0,0.0,First-Shell Pocket Variant

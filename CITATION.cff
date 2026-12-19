@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use the RingAvity benchmark datasets or supplementary materials, please cite this archive."
+type: dataset
+title: "RingAvity Benchmark Archive and Supplementary Data (E1-E8 & Explicit MD/xTB)"
+version: "2.0.0"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.24897747"
+url: "https://github.com/RingAvity/RingAvity-Benchmarks"
+repository-code: "https://github.com/RingAvity/RingAvity"
+license: CC-BY-4.0
+authors:
+  - family-names: Wu
+    given-names: Yaqi
+    orcid: "https://orcid.org/0009-0002-4357-1324"
+    affiliation: "Fujian Key Laboratory of Developmental and Neural Biology, College of Life Sciences, Fujian Normal University, Fuzhou 350117, China"
+  - family-names: Xu
+    given-names: Yuan
+    orcid: "https://orcid.org/0009-0007-7651-4226"
+    affiliation: "College of Computer and Cyber Security, Fujian Normal University, Fuzhou 350117, China"
+  - family-names: Jia
+    given-names: Shengyu
+    affiliation: "Fujian Key Laboratory of Developmental and Neural Biology, College of Life Sciences, Fujian Normal University, Fuzhou 350117, China"
+  - family-names: Zhou
+    given-names: Yuzhen
+    affiliation: "The Cross-Strait Scientific and Technological Innovation Hub of Flower Industry, National Long Term Scientific Research Base for Fujian Orchid Conservation, The Innovation and Application Engineering Technology Research Center of Ornamental Plant Germplasm Resources in Fujian Province, College of Landscape Architecture and Art, Fujian Agriculture and Forestry University, Fuzhou 350002, China"
+  - family-names: Zhao
+    given-names: Kai
+    orcid: "https://orcid.org/0000-0003-0468-2128"
+    affiliation: "Fujian Key Laboratory of Developmental and Neural Biology, College of Life Sciences, Fujian Normal University, Fuzhou 350117, China"

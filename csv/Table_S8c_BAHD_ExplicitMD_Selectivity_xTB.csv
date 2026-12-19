@@ -1,0 +1,13 @@
+﻿Enzyme_System,Construct_or_Substrate,MD_15ns_NAC_pct,MD_15ns_Strict_NAC_pct,Ret_15ns_pct,Bz_3x40ns_Mean_pct,Bz_3x40ns_SEM_pct,Continuous_100ns_NAC_pct,Pooled_Bz_TW_Mean_pct,Pooled_Bz_TW_SEM_pct,Counter_2PE_3x40ns_Mean_pct,Counter_2PE_SEM_pct,MMGBSA_15ns_kcal_mol,MMGBSA_15ns_SD_kcal_mol,GFN2_xTB_Median_kcal_mol,GFN2_xTB_IQR_kcal_mol,Outcome
+Jasmine JsBEAT1 (UJH94663.1),C291V/G36V (Lead 1) + Benzyl-OH,23.0,5.75,98.6,2.95,2.06,17.49,9.56,5.01,10.28,5.84,-19.31,1.87,8.81,7.83–10.86,Lead #1 (6.8x 15ns strict; 7.5x 100ns; 7.6x pooled / 2.0x 3x40ns Bz/2-PE shift; -56% 2-PE)
+Jasmine JsBEAT1 (UJH94663.1),G36A/Y314W (Lead 2) + Benzyl-OH,17.11,3.65,52.9,8.19,2.96,,8.19,2.96,24.81,16.23,-16.77,2.93,9.19,8.06–9.95,Lead #2 (4.3x 15ns strict; 2.5x matched 3x40ns; 0.00 H2O; broad 2-PE acceptance)
+Jasmine JsBEAT1 (UJH94663.1),Wild-Type (448 aa) + Benzyl-OH,10.52,0.84,99.7,3.3,0.35,2.34,2.86,0.4,23.44,7.76,-19.67,1.77,10.83,8.72–15.98,Wild-type reference (native 2-PE preference)
+Jasmine JsBEAT1 (UJH94663.1),H161A (Catalytic Null) + Benzyl-OH,1.4,0.0,93.0,2.11,0.59,,2.11,0.59,0.42,0.03,-17.99,1.85,25.81,23.70–27.29,"Catalytic-null control (Ala161 Cbeta spatial proxy in MD; uncatalyzed xTB direct attack, 0% PT)"
+Jasmine JsBEAT1 (UJH94663.1),F39W/N293A (Decoy) + Benzyl-OH,,,,2.44,1.21,,2.44,1.21,,,,,,,Single-shot decoy rejected in explicit MD (3x40 ns ret. 49.9%; not advanced to 2-PE counter-screen)
+Petunia PhCFAT (DQ767969),WT + Coniferyl alcohol (Native),78.26,30.43,100.0,,,,,,,,-33.88,2.22,,,Active native substrate (reproduces experimental spectrum)
+Petunia PhCFAT (DQ767969),WT + Cinnamyl alcohol (Active),77.14,43.48,100.0,,,,,,,,-22.11,2.13,,,Active substrate (reproduces experimental spectrum)
+Petunia PhCFAT (DQ767969),WT + Benzyl alcohol (Inactive),0.0,0.0,0.0,,,,,,,,-20.24,1.63,,,Inactive substrate (3/3 discrimination)
+Taxus DBAT (AF193765),R363H (Gain-of-Function) + 10-DAB,,,87.52,,,,,,,,-52.71,4.04,,,"29.7x active-site retention gain vs WT (87.52/2.95), directionally aligned with ~26x experimental kcat/Km (You et al., 2018a); 3.10 A His162 H-bond; 0.00 H2O"
+Taxus DBAT (AF193765),Wild-Type + 10-DAB,,,2.95,,,,,,,,-44.75,3.20,,,Wild-type bulky diterpene baseline
+Taxus DBAT (AF193765),H162A (Catalytic Null) + 10-DAB,,,0.0,,,,,,,,-55.5,3.82,,,"Catalytic-dead negative control (You et al., 2018b)"
+Taxus DBAT (AF193765),D166H (Catalytic-Dyad Rewiring) + 10-DAB,,,0.1,,,,,,,,-49.3,,,,"Boundary case: Asp166->His rewires HxxxD proton relay (~15x exp. gain, You et al., 2018a); outside classical His162-anchored 15 ns triage"

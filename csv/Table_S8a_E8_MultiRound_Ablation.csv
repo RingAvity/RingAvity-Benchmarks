@@ -1,0 +1,5 @@
+﻿Workflow_Condition,N_Tasks,Task_Completion_pct,Decoy_Rejection_pct,Residue_Drift_Error_pct,Core_Lock_Enforced,Structured_Round_State
+Standalone LLM (Unconstrained),12,8.3,16.7,75.0,No,No
+Single-Shot Baseline (No Reflection),12,25.0,33.3,41.7,Partial,No
+Single-Context Agent (Chat Summary),12,58.3,75.0,33.3,Prompt-Only,No
+RingAvity Harness (State DB + Core Guard),12,91.7,91.7,0.0,Deterministic,Yes (SQLite)
